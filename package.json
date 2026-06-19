@@ -1,0 +1,27 @@
+{
+  "name": "discord-youtube-music-bot",
+  "version": "1.0.0",
+  "description": "Discord music bot for learning: slash commands, YouTube playback, queue, skip, pause, resume, stop.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "discordjs",
+    "music-bot",
+    "youtube",
+    "nodejs"
+  ],
+  "author": "Thanh Dai",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "latest",
+    "discord.js": "latest",
+    "dotenv": "latest",
+    "libsodium-wrappers": "latest",
+    "play-dl": "latest"
+  }
+}
